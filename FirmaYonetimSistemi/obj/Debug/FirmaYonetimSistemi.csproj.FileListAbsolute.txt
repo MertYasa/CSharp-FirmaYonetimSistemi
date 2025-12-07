@@ -1,0 +1,16 @@
+C:\Users\90543\source\repos\GorsleProglama_2.Odev\GorsleProglama_2.Odev\bin\Debug\GorsleProglama_2.Odev.exe.config
+C:\Users\90543\source\repos\GorsleProglama_2.Odev\GorsleProglama_2.Odev\bin\Debug\GorsleProglama_2.Odev.exe
+C:\Users\90543\source\repos\GorsleProglama_2.Odev\GorsleProglama_2.Odev\bin\Debug\GorsleProglama_2.Odev.pdb
+C:\Users\90543\source\repos\GorsleProglama_2.Odev\GorsleProglama_2.Odev\obj\Debug\GorsleProglama_2.Odev.csproj.AssemblyReference.cache
+C:\Users\90543\source\repos\GorsleProglama_2.Odev\GorsleProglama_2.Odev\obj\Debug\GorsleProglama_2.Odev.Form1.resources
+C:\Users\90543\source\repos\GorsleProglama_2.Odev\GorsleProglama_2.Odev\obj\Debug\GorsleProglama_2.Odev.Properties.Resources.resources
+C:\Users\90543\source\repos\GorsleProglama_2.Odev\GorsleProglama_2.Odev\obj\Debug\GorsleProglama_2.Odev.csproj.GenerateResource.cache
+C:\Users\90543\source\repos\GorsleProglama_2.Odev\GorsleProglama_2.Odev\obj\Debug\GorsleProglama_2.Odev.csproj.CoreCompileInputs.cache
+C:\Users\90543\source\repos\GorsleProglama_2.Odev\GorsleProglama_2.Odev\obj\Debug\GorsleProglama_2.Odev.exe
+C:\Users\90543\source\repos\GorsleProglama_2.Odev\GorsleProglama_2.Odev\obj\Debug\GorsleProglama_2.Odev.pdb
+C:\Users\90543\source\repos\GorsleProglama_2.Odev\GorsleProglama_2.Odev\obj\Debug\GorsleProglama_2.Odev.Form2.resources
+C:\Users\90543\source\repos\GorsleProglama_2.Odev\GorsleProglama_2.Odev\obj\Debug\GorsleProglama_2.Odev.Form3.resources
+C:\Users\90543\source\repos\GorsleProglama_2.Odev\GorsleProglama_2.Odev\obj\Debug\GorsleProglama_2.Odev.Form4.resources
+C:\Users\90543\source\repos\GorsleProglama_2.Odev\GorsleProglama_2.Odev\obj\Debug\GorsleProglama_2.Odev.Form5.resources
+C:\Users\90543\source\repos\GorsleProglama_2.Odev\GorsleProglama_2.Odev\obj\Debug\GorsleProglama_2.Odev.Form6.resources
+C:\Users\90543\source\repos\GorsleProglama_2.Odev\GorsleProglama_2.Odev\obj\Debug\GorsleProglama_2.Odev.Form7.resources
